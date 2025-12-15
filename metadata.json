@@ -1,0 +1,9 @@
+{
+  "name": "LocalEats & Culture Guide",
+  "description": "An AI-powered AR guide for travelers. Point your camera at restaurants or landmarks to get instant, personalized insights, menu highlights, and cultural stories grounded in Google Maps data.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
